@@ -1,0 +1,11 @@
+{
+  "epochs": 100,
+  "lr": 0.01,
+  "batch_size": 32,
+  "seed": 42,
+  "device": "cpu",
+  "out": "results\\lr0_01",
+  "smoke": false,
+  "python": "3.10.11",
+  "torch": "2.14.1+cpu"
+}
