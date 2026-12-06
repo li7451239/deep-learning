@@ -7,7 +7,7 @@
 - lab3/  # 实验三：全连接网络、CNN图像分类
 - lab4/  # 实验四：RNN/LSTM字符文本生成
 - reports/  # 四份实验报告docx文件
-- final_demo/  # 小组最终AI项目演示Demo
+- demo/  # 小组最终AI项目演示Demo
 
 ## 运行环境
 Python 3.10 + PyTorch
